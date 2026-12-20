@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This project has moved to [legitbizXYZ/unredact.tools](https://github.com/legitbizXYZ/unredact.tools).**
+> This repository is archived and no longer updated. Releases, issues and the code now live in the new home.
+
 <div align="center">
 
 # 🕵️ unredact.tools
